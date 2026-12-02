@@ -3,11 +3,12 @@
 Documentación de arquitectura y decisiones técnicas de **Bellumartis** ([bellumartis.com](https://bellumartis.com)), plataforma web desarrollada con **React, Node.js/Express y MySQL** que unifica un archivo histórico de +6.000 contenidos multimedia (artículos, vídeos y podcasts) con comunidad de usuarios, eventos, panel de administración y tienda de libros y merchandising.
 
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/cfebc950-dd53-4283-b36f-010e9fbd2617" />
+*Vista principal y catálogo multimedia (+6.000 contenidos)*
 
-
+<br><br>
 
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/a2e1a319-ec12-4962-a39c-d4b1ff3593ed" />
-
+*Tienda integrada con gestión de variantes y pasarela Redsys*
 
 ## 1. Resumen del proyecto
 
